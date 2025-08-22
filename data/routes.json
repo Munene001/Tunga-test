@@ -1,0 +1,406 @@
+{
+    "routes": [
+      {
+        "origin": "Kawangware",
+        "destination": "City Centre",
+        "slug": "Kaw-Nai",
+        "variants": [
+          {
+            "id": "kawangware-cbd-1",
+            "numbers": ["46", "100"],
+            "name": "Kawangware to City Centre via Ngong Road",
+            "boardingStage": "Kawangware Main Stage",
+            "path": "Ngong Road",
+            "operator": "Kwa Nancy Sacco",
+            "fare": 50,
+            "travelTime": 45,
+            "peakHours": "7-9AM, 5-7PM",
+            "alternatives": ["Take Matatu 107 to Westlands and connect"],
+            "features": ["Express", "Frequent"]
+          },
+          {
+            "id": "kawangware-cbd-2",
+            "numbers": ["46", "100"],
+            "name": "Kawangware to City Centre via Lenana",
+            "boardingStage": "Kawangware Market Stage",
+            "path": "Lenana School",
+            "operator": "Kwa Charles Sacco",
+            "fare": 60,
+            "travelTime": 40,
+            "peakHours": "7-9AM, 5-7PM",
+            "alternatives": ["Take Matatu 46 via Ngong Road"],
+            "features": ["Less Traffic", "Scenic Route"]
+          },
+          {
+            "id": "kawangware-cbd-3",
+            "numbers": ["46B"],
+            "name": "Kawangware to City Centre Direct",
+            "boardingStage": "Kawangware Stage",
+            "path": "Direct",
+            "operator": "Kwa James Sacco",
+            "fare": 70,
+            "travelTime": 35,
+            "peakHours": "7-9:30AM, 5-7PM",
+            "alternatives": ["Regular 46 for cheaper fare"],
+            "features": ["Air Conditioning", "Express"]
+          }
+        ]
+      },
+      {
+        "origin": "Rongai",
+        "destination": "City Centre",
+        "slug": "Ron-Nai",
+        "variants": [
+          {
+            "id": "rongai-cbd-1",
+            "numbers": ["125", "126"],
+            "name": "Rongai to City Centre via Bypass",
+            "boardingStage": "Rongai Main Stage",
+            "path": "Bypass Road",
+            "operator": "Double M Sacco",
+            "fare": 80,
+            "travelTime": 60,
+            "peakHours": "6-9AM, 4-7PM",
+            "alternatives": ["Take 105 to Kibera and connect"],
+            "features": ["Express", "Air Conditioning"]
+          },
+          {
+            "id": "rongai-cbd-2",
+            "numbers": ["125A"],
+            "name": "Rongai to City Centre via Langata",
+            "boardingStage": "Rongai Stage",
+            "path": "Langata Road",
+            "operator": "Nation Sacco",
+            "fare": 90,
+            "travelTime": 70,
+            "peakHours": "6-9AM, 4-7PM",
+            "alternatives": ["Bypass route for faster travel"],
+            "features": ["Scenic", "Comfortable"]
+          }
+        ]
+      },
+      {
+        "origin": "Westlands",
+        "destination": "City Centre",
+        "slug": "West-Nai",
+        "variants": [
+          {
+            "id": "westlands-cbd-1",
+            "numbers": ["111", "115"],
+            "name": "Westlands to City Centre via Waiyaki Way",
+            "boardingStage": "Westlands Stage",
+            "path": "Waiyaki Way",
+            "operator": "Kwa Musa Sacco",
+            "fare": 70,
+            "travelTime": 30,
+            "peakHours": "7-10AM, 4-7PM",
+            "alternatives": ["Take Uber during peak hours"],
+            "features": ["Express", "24/7 Service"]
+          },
+          {
+            "id": "westlands-cbd-2",
+            "numbers": ["111B"],
+            "name": "Westlands to City Centre via Parklands",
+            "boardingStage": "Sarit Centre Stage",
+            "path": "Parklands",
+            "operator": "Westlands Sacco",
+            "fare": 75,
+            "travelTime": 35,
+            "peakHours": "7-10AM, 4-7PM",
+            "alternatives": ["Waiyaki Way route for faster travel"],
+            "features": ["Less Crowded", "Comfortable Seats"]
+          }
+        ]
+      },
+      {
+        "origin": "Juja",
+        "destination": "City Centre",
+        "slug": "Juja-Nai",
+        "variants": [
+          {
+            "id": "juja-cbd-1",
+            "numbers": ["48", "49"],
+            "name": "Juja to City Centre via Thika Road",
+            "boardingStage": "Juja Main Stage",
+            "path": "Thika Road",
+            "operator": "Juja Sacco",
+            "fare": 100,
+            "travelTime": 75,
+            "peakHours": "5:30-9AM, 4-8PM",
+            "alternatives": ["Take matatu to Thika and connect"],
+            "features": ["Long Distance", "Luggage Space"]
+          },
+          {
+            "id": "juja-cbd-2",
+            "numbers": ["48A"],
+            "name": "Juja to City Centre via Ruiru",
+            "boardingStage": "Juja Farm Stage",
+            "path": "Ruiru",
+            "operator": "Thika Road Matatus Sacco",
+            "fare": 110,
+            "travelTime": 85,
+            "peakHours": "5:30-9AM, 4-8PM",
+            "alternatives": ["Thika Road route for direct travel"],
+            "features": ["Scenic", "Less Traffic"]
+          }
+        ]
+      },
+      {
+        "origin": "Kayole",
+        "destination": "City Centre",
+        "slug": "Kay-Nai",
+        "variants": [
+          {
+            "id": "kayole-cbd-1",
+            "numbers": ["14", "15"],
+            "name": "Kayole to City Centre via Jogoo Road",
+            "boardingStage": "Kayole Stage",
+            "path": "Jogoo Road",
+            "operator": "Kayole Sacco",
+            "fare": 60,
+            "travelTime": 50,
+            "peakHours": "6-9AM, 5-7PM",
+            "alternatives": ["Take matatu 11 to Buruburu and connect"],
+            "features": ["Frequent", "Affordable"]
+          },
+          {
+            "id": "kayole-cbd-2",
+            "numbers": ["14A"],
+            "name": "Kayole to City Centre via Outer Ring",
+            "boardingStage": "Donholm Stage",
+            "path": "Outer Ring Road",
+            "operator": "Jogoo Road Sacco",
+            "fare": 65,
+            "travelTime": 45,
+            "peakHours": "6-9AM, 5-7PM",
+            "alternatives": ["Jogoo Road route for cheaper fare"],
+            "features": ["Express", "Less Traffic"]
+          }
+        ]
+      },
+      {
+        "origin": "Ruiru",
+        "destination": "City Centre",
+        "slug": "Rui-Nai",
+        "variants": [
+          {
+            "id": "ruiru-cbd-1",
+            "numbers": ["121", "122"],
+            "name": "Ruiru to City Centre via Thika Road",
+            "boardingStage": "Ruiru Main Stage",
+            "path": "Thika Road",
+            "operator": "Ruiru Sacco",
+            "fare": 90,
+            "travelTime": 70,
+            "peakHours": "5-8:30AM, 4-7:30PM",
+            "alternatives": ["Take matatu to Juja and connect"],
+            "features": ["Express", "Reliable"]
+          },
+          {
+            "id": "ruiru-cbd-2",
+            "numbers": ["121A"],
+            "name": "Ruiru to City Centre via Kahawa Sukari",
+            "boardingStage": "Ruiru Town Stage",
+            "path": "Kahawa Sukari",
+            "operator": "Thika Road Express Sacco",
+            "fare": 95,
+            "travelTime": 80,
+            "peakHours": "5-8:30AM, 4-7:30PM",
+            "alternatives": ["Thika Road route for faster travel"],
+            "features": ["Scenic", "Comfortable"]
+          }
+        ]
+      },
+      {
+        "origin": "Syokimau",
+        "destination": "City Centre",
+        "slug": "Syo-Nai",
+        "variants": [
+          {
+            "id": "syokimau-cbd-1",
+            "numbers": ["110", "111"],
+            "name": "Syokimau to City Centre via Mombasa Road",
+            "boardingStage": "Syokimau Main Stage",
+            "path": "Mombasa Road",
+            "operator": "Syokimau Sacco",
+            "fare": 80,
+            "travelTime": 60,
+            "peakHours": "6-9AM, 5-8PM",
+            "alternatives": ["Take train from Syokimau Station"],
+            "features": ["Express", "Airport Proximity"]
+          },
+          {
+            "id": "syokimau-cbd-2",
+            "numbers": ["110A"],
+            "name": "Syokimau to City Centre via Airport Road",
+            "boardingStage": "Syokimau Gate Stage",
+            "path": "Airport Road",
+            "operator": "Mombasa Road Matatus Sacco",
+            "fare": 90,
+            "travelTime": 55,
+            "peakHours": "6-9AM, 5-8PM",
+            "alternatives": ["Mombasa Road for cheaper fare"],
+            "features": ["Less Traffic", "Scenic"]
+          },
+          {
+            "id": "syokimau-cbd-3",
+            "numbers": ["110B"],
+            "name": "Syokimau to City Centre Direct",
+            "boardingStage": "Syokimau Station Stage",
+            "path": "Direct Expressway",
+            "operator": "Express Sacco",
+            "fare": 100,
+            "travelTime": 50,
+            "peakHours": "6-9:30AM, 5-8PM",
+            "alternatives": ["Regular 110 for affordability"],
+            "features": ["Air Conditioning", "Fast"]
+          }
+        ]
+      },
+      {
+        "origin": "Syokimau",
+        "destination": "Ruiru",
+        "slug": "Syo-Rui",
+        "variants": [
+          {
+            "id": "syokimau-ruiru-1",
+            "numbers": ["145", "146"],
+            "name": "Syokimau to Ruiru via Thika Road Bypass",
+            "boardingStage": "Syokimau Main Stage",
+            "path": "Thika Road Bypass",
+            "operator": "Eastern Bypass Sacco",
+            "fare": 120,
+            "travelTime": 90,
+            "peakHours": "6-9AM, 4-7PM",
+            "alternatives": ["Connect via City Centre"],
+            "features": ["Long Distance", "Luggage Space"]
+          },
+          {
+            "id": "syokimau-ruiru-2",
+            "numbers": ["145A"],
+            "name": "Syokimau to Ruiru via Eastern Bypass",
+            "boardingStage": "Syokimau Gate Stage",
+            "path": "Eastern Bypass",
+            "operator": "Ruiru Connect Sacco",
+            "fare": 130,
+            "travelTime": 100,
+            "peakHours": "6-9AM, 4-7PM",
+            "alternatives": ["Thika Bypass for faster travel"],
+            "features": ["Scenic", "Comfortable"]
+          }
+        ]
+      },
+      {
+        "origin": "Kangemi",
+        "destination": "City Centre",
+        "slug": "Kang-Nai",
+        "variants": [
+          {
+            "id": "kangemi-cbd-1",
+            "numbers": ["105", "106"],
+            "name": "Kangemi to City Centre via Waiyaki Way",
+            "boardingStage": "Kangemi Main Stage",
+            "path": "Waiyaki Way",
+            "operator": "Kangemi Sacco",
+            "fare": 50,
+            "travelTime": 40,
+            "peakHours": "7-9AM, 5-7PM",
+            "alternatives": ["Take 23 to Westlands and connect"],
+            "features": ["Frequent", "Affordable"]
+          },
+          {
+            "id": "kangemi-cbd-2",
+            "numbers": ["105A"],
+            "name": "Kangemi to City Centre via Loresho",
+            "boardingStage": "Kangemi Market Stage",
+            "path": "Loresho",
+            "operator": "Waiyaki Express Sacco",
+            "fare": 60,
+            "travelTime": 35,
+            "peakHours": "7-9AM, 5-7PM",
+            "alternatives": ["Waiyaki Way for direct route"],
+            "features": ["Less Traffic", "Express"]
+          }
+        ]
+      },
+      {
+        "origin": "Lavington",
+        "destination": "City Centre",
+        "slug": "Lav-Nai",
+        "variants": [
+          {
+            "id": "lavington-cbd-1",
+            "numbers": ["48", "48A"],
+            "name": "Lavington to City Centre via Gitanga Road",
+            "boardingStage": "Lavington Mall Stage",
+            "path": "Gitanga Road",
+            "operator": "Lavington Sacco",
+            "fare": 70,
+            "travelTime": 30,
+            "peakHours": "7-10AM, 4-7PM",
+            "alternatives": ["Take 46 to Kawangware and connect"],
+            "features": ["Comfortable", "Scenic"]
+          },
+          {
+            "id": "lavington-cbd-2",
+            "numbers": ["48B"],
+            "name": "Lavington to City Centre via James Gichuru",
+            "boardingStage": "Lavington Green Stage",
+            "path": "James Gichuru Road",
+            "operator": "Valley Road Matatus Sacco",
+            "fare": 75,
+            "travelTime": 25,
+            "peakHours": "7-10AM, 4-7PM",
+            "alternatives": ["Gitanga Road for cheaper fare"],
+            "features": ["Express", "Less Crowded"]
+          }
+        ]
+      },
+      {
+        "origin": "Ruaka",
+        "destination": "City Centre",
+        "slug": "Rua-Nai",
+        "variants": [
+          {
+            "id": "ruaka-cbd-1",
+            "numbers": ["107", "108"],
+            "name": "Ruaka to City Centre via Limuru Road",
+            "boardingStage": "Ruaka Main Stage",
+            "path": "Limuru Road",
+            "operator": "Ruaka Sacco",
+            "fare": 80,
+            "travelTime": 50,
+            "peakHours": "6-9AM, 5-8PM",
+            "alternatives": ["Take 114 to Westlands and connect"],
+            "features": ["Frequent", "Reliable"]
+          },
+          {
+            "id": "ruaka-cbd-2",
+            "numbers": ["107A"],
+            "name": "Ruaka to City Centre via Ndenderu",
+            "boardingStage": "Ruaka Town Stage",
+            "path": "Ndenderu",
+            "operator": "Banana Hill Express Sacco",
+            "fare": 90,
+            "travelTime": 45,
+            "peakHours": "6-9AM, 5-8PM",
+            "alternatives": ["Limuru Road for affordability"],
+            "features": ["Scenic", "Less Traffic"]
+          }
+        ]
+      }
+    ],
+    "popularDestinations": [
+      "City Centre",
+      "Westlands",
+      "Kawangware",
+      "Rongai",
+      "Juja",
+      "Kayole",
+      "Ruiru",
+      "Kangemi",
+      "Lavington",
+      "Ruaka",
+      "Syokimau"
+    ]
+}
