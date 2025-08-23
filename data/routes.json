@@ -258,14 +258,14 @@
         ]
       },
       {
-        "origin": "Syokimau",
-        "destination": "Ruiru",
-        "slug": "Syo-Rui",
+        "origin": "Pipeline",
+        "destination": "City Centre",
+        "slug": "Pip-Nai",
         "variants": [
           {
-            "id": "syokimau-ruiru-1",
+            "id": "pipeline-cbd-1",
             "numbers": ["145", "146"],
-            "name": "Syokimau to Ruiru via Thika Road Bypass",
+            "name": "Pipeline to CBD via Thika Road Bypass",
             "boardingStage": "Syokimau Main Stage",
             "path": "Thika Road Bypass",
             "operator": "Eastern Bypass Sacco",
@@ -276,12 +276,12 @@
             "features": ["Long Distance", "Luggage Space"]
           },
           {
-            "id": "syokimau-ruiru-2",
+            "id": "pipeline-cbd-2",
             "numbers": ["145A"],
-            "name": "Syokimau to Ruiru via Eastern Bypass",
-            "boardingStage": "Syokimau Gate Stage",
+            "name": "Pipeline to CBD via Eastern Bypass",
+            "boardingStage": "Pipeline Gate Stage",
             "path": "Eastern Bypass",
-            "operator": "Ruiru Connect Sacco",
+            "operator": "Pipeline Connect Sacco",
             "fare": 130,
             "travelTime": 100,
             "peakHours": "6-9AM, 4-7PM",

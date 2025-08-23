@@ -14,6 +14,7 @@ export default function SearchPart() {
   const [showOriginSearch, setShowOriginSearch] = useState(false);
   const [showDestinationSearch, setShowDestinationSearch] = useState(false);
   const [routeError, setRouteError] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const router = useRouter();
 
   const {
@@ -31,9 +32,13 @@ export default function SearchPart() {
     }
   }, [currentLocationName]);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setRouteError(""); // Clear previous errors
+    setIsSubmitting(true);
+    
+    // Add a small delay to show the loading animation
+    await new Promise(resolve => setTimeout(resolve, 500));
     
     // Find the route that matches both origin and destination
     const foundRoute = routesData.routes.find(route => 
@@ -48,6 +53,8 @@ export default function SearchPart() {
       // Show error if route not found
       setRouteError("No route found between these locations");
     }
+    
+    setIsSubmitting(false);
   };
 
   const handleOriginSelect = (selectedOrigin: string) => {
@@ -131,9 +138,9 @@ export default function SearchPart() {
               title="Use my current location"
             >
               <Icon
-                icon={isGettingLocation ? "mdi:loading" : "mdi:crosshairs-gps"}
+                icon={isGettingLocation ? "svg-spinners:3-dots-scale" : "mdi:crosshairs-gps"}
                 className={
-                  isGettingLocation ? "animate-spin text-white" : "text-white"
+                  isGettingLocation ? "text-white" : "text-white"
                 }
               />
             </button>
@@ -165,11 +172,20 @@ export default function SearchPart() {
         {/* Find My Matatu Button */}
         <button
           type="submit"
-          disabled={isGettingLocation}
+          disabled={isGettingLocation || isSubmitting}
           className="w-full bg-[#59302C] hover:bg-[#BF4209] text-white font-bold py-3 px-4 rounded-lg transition-colors disabled:opacity-50 flex items-center justify-center gap-2"
         >
-          <Icon icon="mdi:bus" />
-          Find My Matatu
+          {isSubmitting ? (
+            <>
+              <Icon icon="svg-spinners:gooey-balls-1" className="text-xl" />
+              Finding Route...
+            </>
+          ) : (
+            <>
+              <Icon icon="mdi:bus" />
+              Find My Matatu
+            </>
+          )}
         </button>
       </form>
 

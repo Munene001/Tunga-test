@@ -1,4 +1,7 @@
 // components/RouteVariants.tsx
+"use client";
+
+import { useRouter } from "next/navigation";
 import { Icon } from "@iconify/react";
 
 interface Variant {
@@ -12,15 +15,23 @@ interface Variant {
 
 interface RouteVariantsProps {
   variants: Variant[];
+  slug: string;
 }
 
-export default function RouteVariants({ variants }: RouteVariantsProps) {
+export default function RouteVariants({ variants, slug }: RouteVariantsProps) {
+  const router = useRouter();
+
+  const handleVariantClick = (variantId: string) => {
+    router.push(`/routes/${slug}/variant/${variantId}`);
+  };
+
   return (
     <div className="space-y-3 p-4">
       {variants.map((variant) => (
         <div
           key={variant.id}
-          className="w-full bg-white rounded-sm p-3 border border-[#F9DFBE] shadow-sm"
+          className="w-full bg-white rounded-sm p-3 border border-[#F9DFBE] shadow-sm cursor-pointer"
+          onClick={() => handleVariantClick(variant.id)}
         >
           {/* Matatu Number */}
           <div className="flex items-center justify-between mb-3">
@@ -38,15 +49,15 @@ export default function RouteVariants({ variants }: RouteVariantsProps) {
             {/* Operator */}
             <div className="flex items-center gap-2">
               <Icon icon="carbon:kubernetes-operator" className="text-[#CC703D] text-[16px]" />
-              <span className="text-[#59302C] text-[16px">{variant.operator}</span>
+              <span className="text-[#59302C] text-[16px]">{variant.operator}</span>
             </div>
 
             {/* Travel Time */}
             <div className="flex items-center gap-2">
               <Icon icon="mdi:clock-outline" className="text-[#CC703D] text-[16px]" />
-              <span className="text-[#59302C] text-[16px">{variant.travelTime} min</span>
+              <span className="text-[#59302C] text-[16px]">{variant.travelTime} min</span>
               <Icon icon="material-symbols:mode-of-travel" className="text-[#CC703D] text-[16px]" />
-              <span className="text-[#59302C] text-[16px"> travel time</span>
+              <span className="text-[#59302C] text-[16px]"> travel time</span>
             </div>
 
             {/* Peak Hours */}

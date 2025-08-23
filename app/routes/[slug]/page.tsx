@@ -38,7 +38,7 @@ export default function RoutePage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-[#FCE8CF] flex flex-col">
+      <div className="min-h-screen bg-[#FCE8CF] flex flex-col font-[Dos]">
         {/* Top Section (18vh) */}
         <div className="h-[18vh] bg-[#CC703D] flex flex-col justify-top pt-[4vh] pb-[8vh]">
           <div className="flex items-center justify-between px-6">
@@ -55,57 +55,42 @@ export default function RoutePage() {
           </div>
         </div>
         <div className="flex-1 flex items-center justify-center">
-          <div className="text-[#59302C]">Loading route...</div>
+          <div className="animate-pulse text-[#59302C] flex items-center gap-2">
+            <Icon icon="svg-spinners:3-dots-scale" className="text-2xl" />
+            <span>Loading route...</span>
+          </div>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-[#FCE8CF] flex flex-col">
-      {/* Top Section (18vh) */}
-      <div className="h-[18vh] bg-[#CC703D] flex flex-col justify-top pt-[4vh] pb-[8vh]">
-        <div className="flex items-center justify-between px-6">
+    <div className="min-h-screen bg-[#FCE8CF] flex flex-col font-[dos]">
+      {/* Header - Matching the variant page */}
+      <div className="h-[18vh] bg-[#CC703D] flex flex-col pt-[4vh]">
+        <div className="flex items-center justify-between px-4">
           <button
             onClick={() => router.back()}
             className="w-10 h-10 rounded-full bg-white flex items-center justify-center"
           >
-            <Icon
-              icon="mingcute:left-line"
-              className="text-[#59302C] text-xl"
-            />
+            <Icon icon="mingcute:left-line" className="text-[#59302C] text-lg" />
           </button>
-          <h1 className="text-white text-[14px] font-bold">Available Routes</h1>
+          <h1 className="text-white text-base font-bold">Route Details</h1>
         </div>
 
-        {/* Route Icons and Names */}
-        <div className="flex flex-row items-center mt-[4vh] px-6">
-          <div className="flex flex-row gap-[3px] items-center justify-center">
-            <span className="text-white text-[19px] font-bold">{route?.origin}</span>
-            <Icon
-              icon="hugeicons:pin-location-03"
-              className="text-white text-[32px]"
-            />
-          </div>
-          
-          <div className="flex-1 mx-2 border border-dotted border-white"></div>
-          
-          <div className="flex flex-row items-center gap-[3px] justify-center">
-            <Icon
-              icon="mynaui:location-selected"
-              className="text-white text-[32px]"
-            />
-            <span className="text-white text-[19px] font-bold">
-              {route?.destination}
-            </span>
-          </div>
+        <div className="flex flex-row items-center mt-4 px-4">
+          <span className="text-white text-lg font-bold">{route?.origin}</span>
+          <Icon icon="hugeicons:pin-location-03" className="text-white text-xl mx-2" />
+          <div className="flex-1 border-t border-dotted border-white"></div>
+          <Icon icon="mynaui:location-selected" className="text-white text-xl mx-2" />
+          <span className="text-white text-lg font-bold">{route?.destination}</span>
         </div>
       </div>
 
       {/* Variants Section */}
       <div className="flex-1 overflow-y-auto">
         {route?.variants && route.variants.length > 0 ? (
-          <RouteVariants variants={route.variants} />
+          <RouteVariants variants={route.variants} slug={route.slug} />
         ) : (
           <div className="flex items-center justify-center h-full">
             <div className="text-[#59302C]">No variants available for this route</div>

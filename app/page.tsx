@@ -2,19 +2,19 @@
 import { Icon } from "@iconify/react";
 import SearchPart from "@/components/SearchPart";
 import PopularPlaces from "@/components/PopularPlaces";
-import TestComponent from "@/components/TestComponent";
+
 
 export default function HomePage() {
   return (
-    <main className="flex flex-col min-h-screen  font-[Inter]">
+    <main className="flex flex-col min-h-screen  font-[dos]">
       {/* Top Section (~38% of viewport height, #BF4209) */}
       <div className="flex flex-col bg-[#CC703D] pt-6 px-5 h-[38vh]">
         {/* Profile Header - Horizontal layout with picture and settings */}
         <div className="flex justify-between items-center mb-[3vh]">
           <div className="flex items-center gap-1">
             {/* Rounded Profile Picture */}
-            <div className="w-14 h-14 rounded-full bg-[#FCE8CF] border-2 border-[#59302C] flex items-center justify-center">
-              <Icon icon="mdi:user" className="text-[#59302C] text-xl" />
+            <div className="w-14 h-14 rounded-full bg-white border-2 border-[#59302C] flex items-center justify-center ">
+              <Icon icon="fluent-emoji-flat:person-light" className="text-[#59302C] text-[30px] animate-bounce" />
             </div>
             <div className="flex flex-col">
             <span  className="text-white text-[9px] " >Good Morning</span>
@@ -28,7 +28,7 @@ export default function HomePage() {
         </div>
 
         {/* "Navigate Nairobi with Ease" Text */}
-        <h1 className="text-white font-bold text-[35px] leading-[37px]">
+        <h1 className="text-white font-bold text-[35px] leading-[39px]">
           Navigate Nairobi <br /> with Ease!
         </h1>
       </div>

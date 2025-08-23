@@ -46,7 +46,7 @@ export default function DestinationSearchPop({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#FCE8CF] flex flex-col">
+    <div className="fixed inset-0 z-50 bg-[#FCE8CF] flex flex-col font-[dos]">
       {/* Section 1: Upper part (20vh) */}
       <div className="h-[15vh] bg-[#CC703D] flex flex-col justify-top">
         <div className="flex items-center pt-3 justify-between px-6">
@@ -108,7 +108,7 @@ export default function DestinationSearchPop({
                     
                     {/* Item Info */}
                     <div className="flex-1 mx-3">
-                      <div className="text-[#59302C] font-medium text-sm">{item}</div>
+                      <div className="text-[#59302C] font-medium text-[18px]">{item}</div>
                     </div>
                     
                     {/* Right Icon */}

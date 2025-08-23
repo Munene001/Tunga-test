@@ -33,22 +33,23 @@ export interface LocationPoint {
   }
   
   // Function to find the closest location from the user's coordinates
-  export function findClosestLocation(userLat: number, userLng: number): string | null {
-    let closestLocation: string | null = null;
-    let smallestDistance = Infinity;
-  
-    for (const point of approximateLocations) {
-      const distance = getDistance(userLat, userLng, point.lat, point.lng);
-      if (distance < smallestDistance) {
-        smallestDistance = distance;
-        closestLocation = point.name;
-      }
+ // Function to find the closest location from the user's coordinates
+export function findClosestLocation(userLat: number, userLng: number): string | null {
+  let closestLocation: string | null = null;
+  let smallestDistance = Infinity;
+
+  for (const point of approximateLocations) {
+    const distance = getDistance(userLat, userLng, point.lat, point.lng);
+    if (distance < smallestDistance) {
+      smallestDistance = distance;
+      closestLocation = point.name;
     }
-  
-    // You can set a threshold here (e.g., 20 km). If the user is farther than that, maybe return null.
-    if (smallestDistance > 20) {
-      return null; // User is too far from any known location
-    }
-  
-    return closestLocation;
   }
+
+  // Reduced threshold from 20km to 2km as requested
+  if (smallestDistance > 2) { // Now only 2km radius
+    return null; // User is too far from any known location
+  }
+
+  return closestLocation;
+}
